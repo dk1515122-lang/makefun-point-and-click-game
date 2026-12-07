@@ -1,0 +1,36 @@
+/* The Last Light of Gull Rock — page chrome only. The game itself is painted
+   on the canvas; this file just centres it on a dark sea-night backdrop. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #14101c;
+  color: #e8dcc0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  border: 2px solid #4a2f1c;
+  border-radius: 6px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #1c1410;
+}
+#hint {
+  margin: 0;
+  font-size: 14px;
+  font-style: italic;
+  color: #b9a888;
+  text-align: center;
+}
